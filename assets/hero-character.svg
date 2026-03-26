@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 750" fill="none">
+  <defs>
+    <linearGradient id="skin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d4a574"/>
+      <stop offset="100%" stop-color="#b8895c"/>
+    </linearGradient>
+    <linearGradient id="armor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff4040"/>
+      <stop offset="50%" stop-color="#cc1a1a"/>
+      <stop offset="100%" stop-color="#8a0e0e"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffd700"/>
+      <stop offset="100%" stop-color="#ff9500"/>
+    </linearGradient>
+    <linearGradient id="cape" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#cc2020"/>
+      <stop offset="100%" stop-color="#3a0808"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff5050"/>
+      <stop offset="100%" stop-color="#bb2020"/>
+    </linearGradient>
+    <linearGradient id="energy" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00ff88"/>
+      <stop offset="50%" stop-color="#ffd700"/>
+      <stop offset="100%" stop-color="#ff3333"/>
+    </linearGradient>
+    <linearGradient id="darkCloth" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2a2a2a"/>
+      <stop offset="100%" stop-color="#151515"/>
+    </linearGradient>
+    <filter id="gl">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="gl2">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Aura -->
+  <ellipse cx="250" cy="420" rx="160" ry="280" fill="none" stroke="url(#energy)" stroke-width="1.5" opacity="0.1" filter="url(#gl)">
+    <animate attributeName="rx" values="160;170;160" dur="3s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.1;0.2;0.1" dur="3s" repeatCount="indefinite"/>
+  </ellipse>
+
+  <!-- Cape -->
+  <path d="M190 250 C160 300 130 450 150 650 L250 670 L350 650 C370 450 340 300 310 250 Z" fill="url(#cape)" opacity="0.85"/>
+  <path d="M190 250 C175 320 150 460 160 600" stroke="#ff5555" stroke-width="0.8" opacity="0.2" fill="none"/>
+
+  <!-- Legs -->
+  <path d="M215 500 L205 640 C205 655 215 665 230 665 L245 665 C255 665 258 655 258 645 L248 500 Z" fill="url(#darkCloth)"/>
+  <path d="M252 500 L258 640 C258 655 265 665 275 665 L290 665 C300 665 303 655 300 645 L295 500 Z" fill="url(#darkCloth)"/>
+  <!-- Boots -->
+  <path d="M200 630 L200 660 C200 672 215 680 235 680 L248 680 C256 680 258 672 258 662 L258 630 Z" fill="url(#armor)"/>
+  <path d="M252 630 L252 660 C252 672 265 680 280 680 L295 680 C305 680 305 672 303 662 L300 630 Z" fill="url(#armor)"/>
+  <rect x="200" y="630" width="58" height="5" rx="2.5" fill="url(#gold)" filter="url(#gl)"/>
+  <rect x="252" y="630" width="52" height="5" rx="2.5" fill="url(#gold)" filter="url(#gl)"/>
+
+  <!-- Torso -->
+  <path d="M205 235 C195 280 192 370 205 490 L300 490 C313 370 310 280 300 235 Z" fill="url(#darkCloth)"/>
+
+  <!-- Chest Armor -->
+  <path d="M210 245 L250 275 L295 245 L290 345 L250 365 L215 345 Z" fill="url(#armor)" opacity="0.9"/>
+  <!-- Chest emblem -->
+  <path d="M237 290 L250 300 L263 290 L263 340 L250 350 L237 340 Z" fill="url(#gold)" filter="url(#gl)"/>
+  <!-- Chest X mark -->
+  <line x1="242" y1="310" x2="258" y2="335" stroke="#ffd700" stroke-width="2" filter="url(#gl)" opacity="0.8"/>
+  <line x1="258" y1="310" x2="242" y2="335" stroke="#ffd700" stroke-width="2" filter="url(#gl)" opacity="0.8"/>
+
+  <!-- Belt -->
+  <rect x="208" y="478" width="90" height="18" rx="4" fill="#333"/>
+  <rect x="235" y="475" width="35" height="24" rx="4" fill="url(#gold)" filter="url(#gl)"/>
+  <!-- Belt buckle QB -->
+  <text x="252" y="493" text-anchor="middle" font-family="Arial Black" font-size="10" fill="#1a0a0a" font-weight="900">QB</text>
+
+  <!-- Left Arm -->
+  <path d="M205 240 C175 255 155 320 150 385" stroke="url(#darkCloth)" stroke-width="32" stroke-linecap="round" fill="none"/>
+  <ellipse cx="200" cy="248" rx="26" ry="18" fill="url(#armor)"/>
+  <ellipse cx="200" cy="248" rx="15" ry="9" fill="url(#gold)" filter="url(#gl)"/>
+  <!-- Left gauntlet -->
+  <path d="M138 360 C134 378 132 404 145 422 L170 422 C183 404 180 378 175 360 Z" fill="url(#armor)"/>
+  <rect x="138" y="382" width="35" height="4" rx="2" fill="url(#gold)" filter="url(#gl)"/>
+  <!-- Left hand energy -->
+  <circle cx="157" cy="435" r="14" fill="url(#darkCloth)"/>
+  <circle cx="157" cy="435" r="10" fill="url(#energy)" filter="url(#gl2)" opacity="0.7">
+    <animate attributeName="r" values="10;14;10" dur="2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.7;1;0.7" dur="2s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Right Arm (extended forward) -->
+  <path d="M300 240 C335 255 365 295 395 340" stroke="url(#darkCloth)" stroke-width="32" stroke-linecap="round" fill="none"/>
+  <ellipse cx="305" cy="248" rx="26" ry="18" fill="url(#armor)"/>
+  <ellipse cx="305" cy="248" rx="15" ry="9" fill="url(#gold)" filter="url(#gl)"/>
+  <!-- Right gauntlet -->
+  <path d="M380 318 C388 335 398 362 386 382 L360 382 C348 362 352 335 358 318 Z" fill="url(#armor)"/>
+  <rect x="358" y="340" width="30" height="4" rx="2" fill="url(#gold)" filter="url(#gl)"/>
+  <!-- Right fist energy burst -->
+  <circle cx="386" cy="392" r="16" fill="url(#darkCloth)"/>
+  <circle cx="386" cy="392" r="22" fill="url(#energy)" filter="url(#gl2)" opacity="0.45">
+    <animate attributeName="r" values="22;30;22" dur="1.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.45;0.7;0.45" dur="1.5s" repeatCount="indefinite"/>
+  </circle>
+  <!-- Energy lines -->
+  <line x1="405" y1="384" x2="445" y2="368" stroke="#ffd700" stroke-width="1.5" filter="url(#gl)" opacity="0.6">
+    <animate attributeName="opacity" values="0.6;0;0.6" dur="1s" repeatCount="indefinite"/>
+  </line>
+  <line x1="408" y1="396" x2="450" y2="396" stroke="#ff3333" stroke-width="1.5" filter="url(#gl)" opacity="0.5">
+    <animate attributeName="opacity" values="0.5;0;0.5" dur="1.2s" repeatCount="indefinite"/>
+  </line>
+  <line x1="400" y1="408" x2="438" y2="425" stroke="#00ff88" stroke-width="1.5" filter="url(#gl)" opacity="0.4">
+    <animate attributeName="opacity" values="0.4;0;0.4" dur="0.9s" repeatCount="indefinite"/>
+  </line>
+
+  <!-- Neck -->
+  <rect x="235" y="212" width="35" height="28" rx="10" fill="url(#skin)"/>
+
+  <!-- Head -->
+  <ellipse cx="252" cy="188" rx="48" ry="52" fill="url(#skin)"/>
+
+  <!-- Mask -->
+  <path d="M212 180 C212 165 228 152 252 152 C276 152 292 165 292 180 L292 198 C292 203 288 207 283 207 L221 207 C216 207 212 203 212 198 Z" fill="#1e1e1e"/>
+  <!-- Visor -->
+  <path d="M220 180 L244 184 L252 180 L260 184 L284 180" stroke="#ff3333" stroke-width="2.5" fill="none" filter="url(#gl)">
+    <animate attributeName="stroke" values="#ff3333;#ffd700;#ff3333" dur="3s" repeatCount="indefinite"/>
+  </path>
+  <!-- Eyes -->
+  <line x1="224" y1="182" x2="244" y2="186" stroke="#ff3333" stroke-width="3.5" stroke-linecap="round" filter="url(#gl2)"/>
+  <line x1="260" y1="186" x2="280" y2="182" stroke="#ff3333" stroke-width="3.5" stroke-linecap="round" filter="url(#gl2)"/>
+
+  <!-- Hair (spiky anime) -->
+  <g fill="url(#hair)">
+    <path d="M210 178 C192 150 175 115 165 75 C185 105 202 130 215 148 Z"/>
+    <path d="M218 168 C200 128 188 80 195 35 C208 78 218 118 225 148 Z"/>
+    <path d="M238 158 C228 108 232 55 252 10 C252 65 248 115 245 145 Z"/>
+    <path d="M262 155 C272 102 290 50 318 18 C300 68 282 115 268 145 Z"/>
+    <path d="M280 163 C298 122 325 85 352 60 C330 95 308 128 290 155 Z"/>
+    <path d="M292 178 C315 155 342 135 368 125 C345 142 322 162 302 175 Z"/>
+    <path d="M208 188 C188 205 162 228 148 262 C165 238 185 218 205 200 Z" opacity="0.65"/>
+    <path d="M296 188 C316 205 342 228 358 262 C340 238 320 218 300 200 Z" opacity="0.65"/>
+  </g>
+
+  <!-- Scarf tails -->
+  <path d="M218 207 C200 228 182 262 168 300" stroke="url(#armor)" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.75"/>
+  <path d="M218 207 C196 232 175 270 162 310" stroke="url(#armor)" stroke-width="6" stroke-linecap="round" fill="none" opacity="0.5"/>
+
+  <!-- Shopping bag on belt (QuickBuy branding) -->
+  <g transform="translate(300, 460) scale(0.6)" opacity="0.8">
+    <rect x="0" y="8" width="30" height="28" rx="3" fill="url(#gold)" filter="url(#gl)"/>
+    <path d="M8 8 C8 -2 22 -2 22 8" stroke="#1a0a0a" stroke-width="2.5" fill="none"/>
+    <path d="M12 18 L10 28 L15 28 L13 22 L20 18 Z" fill="#1a0a0a" opacity="0.6"/>
+  </g>
+</svg>

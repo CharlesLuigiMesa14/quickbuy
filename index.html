@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QUICKBUY</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Russo+One&family=Orbitron:wght@400;700;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Ambient particles -->
+  <div class="amb" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <canvas id="cryptoParticles"></canvas>
+
+  <div class="app">
+    <nav class="top-nav">
+      <div class="top-brand">
+        <img src="assets/logo.png" alt="QuickBuy Logo" class="top-brand-logo">
+        <span class="top-brand-title">QUICKBUY</span>
+      </div>
+      <div class="top-right">
+        <a class="top-link" href="https://opensea.io/" target="_blank" rel="noopener noreferrer" aria-label="OpenSea">
+          <img src="assets/logo-opensea.svg" alt="OpenSea" width="14" height="14">
+        </a>
+        <a class="top-link" href="https://pump.fun/" target="_blank" rel="noopener noreferrer" aria-label="Pump.fun">
+          <img src="assets/icon-pumpfun.ico" alt="Pump.fun" width="14" height="14">
+        </a>
+        <a class="top-link top-link-x" href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="X">
+          <img src="assets/logo-x.png" alt="X" width="14" height="14">
+        </a>
+      </div>
+    </nav>
+
+    <!-- ========== QUICKBUY PANEL (FULL WIDTH) ========== -->
+    <section class="panel">
+      <!-- Logo -->
+      <div class="logo" id="mainLogo">
+        <img src="assets/logo.png" alt="QuickBuy Logo" class="logo-image logo-image-main">
+        <p class="arena-kicker">WELCOME TO</p>
+        <h1 class="logo-h">QUICKBUY</h1>
+        <p class="logo-s">Collect. Trade. Conquer.</p>
+        <p class="arena-copy">The next generation of on-chain NFT trading is here. Own rare digital assets, trade with precision, and dominate the market.</p>
+      </div>
+      <div class="panel-deco" aria-hidden="true">
+        <span class="pd-line"></span>
+        <span class="pd-dot"></span>
+        <span class="pd-line"></span>
+      </div>
+      <div class="micro-chips" aria-hidden="true">
+        <span class="mc mc-r"><i class="fas fa-fire"></i> HYPE</span>
+        <span class="mc mc-g"><i class="fas fa-signal"></i> LIVE UI</span>
+        <span class="mc mc-y"><i class="fas fa-coins"></i> ZERO FEES*</span>
+      </div>
+
+      <!-- ===== CARDS (Smashers-style: image backgrounds + readable text) ===== -->
+      <div class="cards">
+
+        <!-- PLAY card -->
+        <div class="card crd-play card-static">
+          <div class="card-bg">
+            <img src="assets/icon-controller.png" alt="" class="cbg cbg-main">
+            <img src="assets/icon-sword.png" alt="" class="cbg cbg-s1">
+            <img src="assets/char-robot.png" alt="" class="cbg cbg-s2">
+          </div>
+          <div class="card-inner">
+            <div class="card-txt">
+              <h2 class="card-h">PLAY</h2>
+                <p class="card-sub">TRADING TERMINAL</p>
+            </div>
+            <div class="card-deco">
+              <span class="btc-chip" aria-hidden="true">
+                <img src="assets/icon-bitcoin.png" alt="" width="18">
+              </span>
+            </div>
+          </div>
+          <div class="card-shine"></div>
+        </div>
+        <div class="play-soon" aria-hidden="true">
+          <div class="play-soon-ico"><i class="fas fa-rocket"></i></div>
+          <h3 class="play-soon-h">COMING SOON</h3>
+          <div class="play-soon-line" aria-hidden="true"></div>
+          <p class="play-soon-p">Core trading modules are in final build.<br>Stay tuned for the next <strong>QuickBuy drop</strong></p>
+        </div>
+      </div>
+
+      <div class="foot">quickbuy launch hub</div>
+    </section>
+
+    <div class="top-marquee top-marquee-divider" aria-hidden="true">
+      <div class="top-marquee-track">
+        <span>PUMPFUN</span><span>ON-CHAIN</span><span>WEB3</span><span>CARTMONS</span><span>QUICKBUY</span><span>COLLECT</span><span>TRADE</span><span>CONQUER</span><span>PLAY.QUICKBUY.XYZ</span><span>OPENSEA</span>
+        <span>PUMPFUN</span><span>ON-CHAIN</span><span>WEB3</span><span>CARTMONS</span><span>QUICKBUY</span><span>COLLECT</span><span>TRADE</span><span>CONQUER</span><span>PLAY.QUICKBUY.XYZ</span><span>OPENSEA</span>
+      </div>
+    </div>
+
+    <section class="roadmap">
+      <div class="road-head">
+        <h2 class="road-title">Roadmap</h2>
+        <p class="road-sub">Our journey to building the ultimate on-chain trading platform.</p>
+      </div>
+      <div class="road-particles" aria-hidden="true">
+        <i></i><i></i><i></i><i></i><i></i><i></i>
+      </div>
+      <div class="stack-grid">
+        <article class="stack-card is-live">
+          <span class="phase-bg" aria-hidden="true"></span>
+          <div class="stack-meta">
+            <span class="stack-phase"><i class="fas fa-rocket"></i> PHASE 1</span>
+            <span class="stack-tag">Current</span>
+          </div>
+          <h3>Launch & Foundation</h3>
+          <ul>
+            <li><i class="fas fa-globe"></i>Website + branding launch</li>
+            <li><i class="fas fa-file-signature"></i>Smart contract deployment</li>
+            <li><i class="fas fa-gem"></i>Initial NFT mint</li>
+            <li><i class="fas fa-gift"></i>Early supporter rewards</li>
+          </ul>
+        </article>
+        <article class="stack-card">
+          <span class="phase-bg" aria-hidden="true"></span>
+          <div class="stack-meta">
+            <span class="stack-phase"><i class="fas fa-chart-line"></i> PHASE 2</span>
+            <span class="stack-tag">Coming Soon</span>
+          </div>
+          <h3>Market & Utility</h3>
+          <ul>
+            <li><i class="fas fa-trophy"></i>Trading competitions (Fast Flip challenges)</li>
+            <li><i class="fas fa-user-check"></i>Holder perks & whitelist benefits</li>
+            <li><i class="fas fa-gamepad"></i>Reveal of game concept + sneak peeks</li>
+            <li><i class="fas fa-handshake"></i>Partnerships & collaborations</li>
+          </ul>
+        </article>
+        <article class="stack-card">
+          <span class="phase-bg" aria-hidden="true"></span>
+          <div class="stack-meta">
+            <span class="stack-phase"><i class="fas fa-shield-halved"></i> PHASE 3</span>
+            <span class="stack-tag">Coming Soon</span>
+          </div>
+          <h3>Game Development</h3>
+          <ul>
+            <li><i class="fas fa-flask"></i>Release of CartMons: The QuickBuy Quest (Beta)</li>
+            <li><i class="fas fa-user-astronaut"></i>NFT integration (playable characters)</li>
+            <li><i class="fas fa-ranking-star"></i>Leaderboard + reward system</li>
+            <li><i class="fas fa-coins"></i>In-game earning mechanics testing</li>
+            <li><i class="fas fa-comments"></i>Community feedback & updates</li>
+          </ul>
+        </article>
+        <article class="stack-card">
+          <span class="phase-bg" aria-hidden="true"></span>
+          <div class="stack-meta">
+            <span class="stack-phase"><i class="fas fa-cubes"></i> PHASE 4</span>
+            <span class="stack-tag">Coming Soon</span>
+          </div>
+          <h3>Expansion & Ecosystem</h3>
+          <ul>
+            <li><i class="fas fa-rocket"></i>Full game launch</li>
+            <li><i class="fas fa-sparkles"></i>Advanced NFT utility (skills, upgrades)</li>
+            <li><i class="fas fa-medal"></i>Token / reward system</li>
+            <li><i class="fas fa-calendar-check"></i>Seasonal events & tournaments</li>
+            <li><i class="fas fa-infinity"></i>Expansion to future games / metaverse</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="kpi-section">
+      <div class="about-kpi-layout">
+        <article class="about-panel">
+          <h2 class="about-title">About <span>QUICK</span><br>BUY</h2>
+          <p>QuickBuy NFT is built for speed, instinct, and high-stakes opportunity. We focus on rapid NFT acquisitions - getting in early, making decisive moves, and embracing market reality: profit fast or lose it all.</p>
+          <p>This is not about slow plays or long holds. It is about timing, momentum, and calculated risk. Whether you are chasing the next breakout collection or flipping assets in real time, every second counts.</p>
+          <p>But QuickBuy NFT is more than trading. We are building an evolving ecosystem where every NFT has future utility across games and rewards.</p>
+          <p class="about-highlight">Buy fast. Play smart. Win big - or learn fast.</p>
+          <div class="about-links">
+            <a href="https://opensea.io/" target="_blank" rel="noopener noreferrer">OPENSEA <img src="assets/logo-opensea.svg" alt="" aria-hidden="true"></a>
+            <a href="https://pump.fun/" target="_blank" rel="noopener noreferrer">PUMPFUN <img src="assets/icon-pumpfun.ico" alt="" aria-hidden="true"></a>
+            <a href="https://x.com/" target="_blank" rel="noopener noreferrer">X <img src="assets/logo-x.png" alt="" aria-hidden="true"></a>
+          </div>
+        </article>
+      </div>
+      <footer class="about-footer">
+        <div class="about-footer-brand">
+          <img src="assets/logo.png" alt="QuickBuy" class="about-footer-logo">
+          <span>QUICKBUY</span>
+          <i class="fas fa-bolt"></i>
+        </div>
+        <p class="about-footer-copy">PLAY.QUICKBUY.XYZ  •  2026 QUICKBUY. ALL RIGHTS RESERVED.</p>
+        <div class="about-footer-links">
+          <a href="https://opensea.io/" target="_blank" rel="noopener noreferrer">OPENSEA</a>
+          <a href="https://pump.fun/" target="_blank" rel="noopener noreferrer">PUMPFUN</a>
+          <a href="https://x.com/" target="_blank" rel="noopener noreferrer">X</a>
+        </div>
+      </footer>
+    </section>
+  </div>
+
+  <!-- Coming Soon Modal -->
+  <div class="mo" id="modal">
+    <div class="mo-box">
+      <div class="mo-glow"></div>
+      <button class="mo-x" onclick="hideComingSoon()"><i class="fas fa-times"></i></button>
+      <div class="mo-ico">
+        <i class="fas fa-rocket"></i>
+      </div>
+      <h2 class="mo-h">COMING SOON</h2>
+      <p class="mo-feat" id="moFeat">Feature</p>
+      <p class="mo-p">We're cooking something epic.<br>Stay tuned for the next <strong>QuickBuy drop</strong></p>
+      <div class="mo-line"></div>
+      <div class="mo-soc">
+        <span>Follow for updates</span>
+        <div class="mo-row">
+          <i class="fab fa-discord"></i>
+          <i class="fab fa-x-twitter"></i>
+          <i class="fab fa-telegram"></i>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.lordicon.com/lordicon.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
